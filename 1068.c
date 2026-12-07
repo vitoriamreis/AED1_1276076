@@ -4,7 +4,7 @@ Nome        : Vitória Mota Reis
 Linguagem   : C
 Problema    : https://judge.beecrowd.com/pt/problems/view/1068
 Data        : 04/12/2026
-Objetivo    : balanço de cadeias utilizando lista encadeada de pilha
+Objetivo    : balanço de parenteses utilizando lista encadeada de pilha
 Dificuldade : identificar pilha vazia
 Uso de IA   : explicar a operação push usando ponteiros
 -------------------------------------------------------------------------- */
